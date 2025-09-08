@@ -1,0 +1,90 @@
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .bem-vindo h2 {
+        font-size: 1.8em;
+        margin-bottom: 8px;
+
+    }
+    .bem-vindo p, .especializados p {
+        font-size: 0.9em;
+        max-width: 100%;
+        margin: 0 auto 15px auto;
+    }
+    .card{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .card h2 {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+    }
+    .card p {
+        font-size: 0.9em;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+    .card img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        margin-top: 15px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .especializados h3 {
+
+        font-size: 1.5em;
+        margin-bottom: 10px;
+    }
+    .especializados h4 {
+        font-size: 1.2em;
+        margin-bottom: 8px;
+    }
+    .conteudo h2 {
+        font-size: 1.8em;
+        margin-bottom: 8px;
+        text-align: center;
+
+    }
+    .conteudo h3, .conteudo h4 {
+        font-size: 1.2em;
+        margin-bottom: 8px;
+        text-align: start;
+
+    }
+    .conteudo p {
+        font-size: 0.9em;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+    .conteudo img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        margin-top: 15px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .conteudo1 h2 {
+        font-size: 1.8em;
+        margin-bottom: 8px;
+        text-align: center;
+
+    }
+    .conteudo1 h3, .conteudo1 h4 {
+        font-size: 1.2em;
+        margin-bottom: 8px;
+        text-align: start;
+
+    }
+    .conteudo1 p {
+        font-size: 0.9em;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+}
